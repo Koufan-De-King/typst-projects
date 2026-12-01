@@ -30,7 +30,9 @@ $
 *Claim.* For every integer k greater than 2, we have $k - 1 >= k^(1/2)$.
 
 *Proof.* 
-$k - 1 >= sqrt(k)
+$k - 1 >= sqrt(k) \
+<=> (k-1)^2 >= sqrt(k)^2, #h(1em) "since" k >= 1 \
+<=> k^2 - 2k + 1 
 $
 
 === Lemma 2
