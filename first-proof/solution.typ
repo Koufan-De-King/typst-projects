@@ -69,7 +69,7 @@ Comparing $phi.alt(n)$ and $sqrt(n/2)$, we can see that:
 
 - whenever $a_i >= 2$, we have $p_i^(a_i-1) >= p_i^(a_i/2)$ (by lemma 2, $a_i-1 >= a_i/2$ ), \
 - when $a_i = 1$, if $p>2$, we have $p_i - 1 >= p_i^(1/2)$ (by lemma 1), \
-- and if we get $a_i = 1$ and $p=2$, since it can happen at most one time, we bring in the factor of $sqrt(2)/2$ in the expression for $sqrt(n/2)$ so that $p_i - 1 >= p_i^(1/2) dot (sqrt(2)/2)$ \
+- and if we get $a_i = 1$ and $p=2$, since it can happen at most one time, we bring in the factor of $sqrt(2)/2$ in the expression for $sqrt(n/2)$ for the comparison---so that $p_i - 1 >= p_i^(1/2) dot (sqrt(2)/2)$ \
   - $"which holds true because when" p=2, "LHS" = 2 - 1 = 1 "and RHS" = sqrt(2) dot sqrt(2) / 2 = 1
   => "LHS" >= "RHS"
     $
